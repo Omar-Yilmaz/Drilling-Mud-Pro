@@ -64,9 +64,6 @@ with st.sidebar:
                      "⚖️ Mud Weighting"])
 
     st.markdown("---")
-    st.success(
-        "🎓 **Festival Tip:**\nShow the judges the **Advanced Rheology** tab. The comparison between Bingham Plastic and Power Law models demonstrates deep engineering understanding.")
-
 # ==========================================
 # PAGE 1: Overview
 # ==========================================
