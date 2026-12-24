@@ -16,3 +16,10 @@ Provides an accessible Streamlit interface with interactive Plotly visualization
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+---
+
+## Author & License
+
+**Omar Yilmaz** — Department of Petroleum Engineering, University of Kirkuk ([GitHub](https://github.com/Omar-Yilmaz))  
+Licensed under the [MIT License](./LICENSE).
